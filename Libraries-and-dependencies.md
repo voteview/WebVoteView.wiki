@@ -28,8 +28,12 @@ _Most of these libraries should only be updated through **apt-get update && apt-
 - [topojson](https://github.com/mbostock/topojson). We are running v1.4.2 2013-09-27, current v1.6.27 2016-09-07.
 - [bootstrap-slider](https://github.com/seiyria/bootstrap-slider). We are running v7.1.1 2016-05-26, current v9.2.0 2016-08-25.
 
-_Currently we just manually upgrade (use min versions) but we should investigate moving to node or bower_
+_Currently we just manually upgrade (use min versions) but we should investigate moving to node_
 
 ### Python Modules
 
 Todo
+
+### Misc
+
+We have legacy copies of modernizr and selectivizr and respond--not clear if/what these are currently being used with/for.
