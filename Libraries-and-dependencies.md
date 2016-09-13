@@ -1,5 +1,7 @@
 We should keep track of the versions we are running, the current versions, whether the framework is supported or deprecated by its developers, and what our upgrade path is.
- 
+
+VERSION NUMBERS AS OF **2016-09-13**
+
 ### Services
 - nginx (web server)
 - uwsgi (how nginx runs Python scripts)
