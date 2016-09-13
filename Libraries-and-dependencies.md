@@ -2,8 +2,11 @@ We should keep track of the versions we are running, the current versions, wheth
 
 VERSION NUMBERS AS OF **2016-09-13**
 
+### OS
+- [Ubuntu](http://www.ubuntu.com/). We are running v14.04.5 LTS 2016-08-04. **END OF LIFE APRIL 2019 IMPORTANT**. Current release v16.04.1 2016-07-21.
+
 ### Services
-- nginx (web server)
+- [nginx](https://nginx.org/en/) (web server). We are running v1.4.6 2014-03-04. Current is v1.11.4 2016-09-13. Upgrade through apt. 
 - uwsgi (how nginx runs Python scripts)
 - Bottle (templating system and web layer for python)
 - Python (scripts and execution
