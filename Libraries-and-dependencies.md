@@ -5,6 +5,8 @@ VERSION NUMBERS AS OF **2016-09-13**
 ### OS
 - [Ubuntu](http://www.ubuntu.com/). We are running v14.04.5 LTS 2016-08-04. **END OF LIFE APRIL 2019 IMPORTANT**. Current release v16.04.1 2016-07-21.
 
+_To upgrade Ubuntu, use **sudo do-release-upgrade**. But probably check that the virtualization system we're on allows for the upgrade first._
+
 ### Services
 - [nginx](https://nginx.org/en/) (web server). We are running v1.4.6 2014-03-04. Current is v1.11.4 2016-09-13. Upgrade through apt. 
 - [uwsgi](https://github.com/unbit/uwsgi) (how nginx runs Python scripts). We are running v1.9.17.1 2013-09-24, current v2.0.13.1 2016-05-12.
