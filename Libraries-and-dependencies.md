@@ -13,6 +13,7 @@ VERSION NUMBERS AS OF **2016-09-13**
 
 ### Javascript Frameworks
 - [bootstrap](https://github.com/twbs/bootstrap). We are running v3.2.0 2014-06-26, current v3.3.7 2016-07-25.
+- [clipboard.js](https://github.com/zenorocha/clipboard.js/). We are running v1.5.12 2016-06-09, which is the current version.
 - [crossfilter](https://github.com/crossfilter/crossfilter) -- do not confuse with the deprecated square crossfilter. We are running v1.3.7 2013-12-03, current either v1.3.14 2016-06-09 or v1.4.0-alpha.06 2016-05-17.
 - [d3](https://github.com/d3/d3). We are running v3.55 2015-02-10, current v4.2.3 2016-09-13.
 - [dc.js](https://github.com/dc-js/dc.js). We are runnning v2.00-beta.11 2015-06-01, current v2.00-beta.26 2016-02-11.
