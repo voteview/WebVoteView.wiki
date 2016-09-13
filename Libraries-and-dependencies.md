@@ -34,13 +34,13 @@ _Currently we just manually upgrade (use min versions) but we should investigate
 
 ### Python Modules
 - Bottle (as above). Running 0.12.0. Current 0.12.9. 
-- fuzzywuzzy. Running 0.10.0. Current 0.11.1.
-- pymongo. Running 3.2.2. Current 3.3.0.
-- requests. Running 2.10.0. Current 2.11.1.
-- xlwt. Running 1.0.0. Current 1.1.2.
+- fuzzywuzzy. Running 0.11.1. Current.
+- pymongo. Running 3.3.0. Current.
+- requests. Running 2.11.1. Current.
+- xlwt. Running 1.1.2. Current.
 - email_validator. Running 1.0.1. Current.
 
-_This should be updated with **pip**. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
+_This should be updated with **sudo pip install _packagename_ --upgrade**. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
 
 Todo
 
