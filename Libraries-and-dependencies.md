@@ -7,12 +7,13 @@ VERSION NUMBERS AS OF **2016-09-13**
 
 ### Services
 - [nginx](https://nginx.org/en/) (web server). We are running v1.4.6 2014-03-04. Current is v1.11.4 2016-09-13. Upgrade through apt. 
-- uwsgi (how nginx runs Python scripts)
-- Bottle (templating system and web layer for python)
-- Python (scripts and execution
-- MongoDB (Database layer)
-- Let's Encrypt (HTTPs)
-- Github (code backup and deployment)
+- [uwsgi](https://github.com/unbit/uwsgi) (how nginx runs Python scripts). We are running v1.9.17.1 2013-09-24, current v2.0.13.1 2016-05-12.
+- [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12 2013-07-19, which is the current production version. Possible migration path as it deprecates: Flask. This will break some of our tpl files, as well as our app.py. 
+- Python (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.12 2016-06-25.
+- MongoDB (Database layer). We are running v3.2.9 2016-08-16, which is the current version.
+- Let's Encrypt (HTTPs). This autoupdates when it runs.
+- git -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
+Most of these libraries should only be updated through **apt-get update && apt-get upgrade**
 
 ### Javascript Frameworks
 - [bootstrap](https://github.com/twbs/bootstrap). We are running v3.2.0 2014-06-26, current v3.3.7 2016-07-25.
