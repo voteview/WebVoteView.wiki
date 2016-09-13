@@ -27,3 +27,5 @@ _Most of these libraries should only be updated through **apt-get update && apt-
 - [d3-queue](https://github.com/d3/d3-queue). We are running v1.0.4 2013-04-06, current v3.0.3 2016-08-15.
 - [topojson](https://github.com/mbostock/topojson). We are running v1.4.2 2013-09-27, current v1.6.27 2016-09-07.
 - [bootstrap-slider](https://github.com/seiyria/bootstrap-slider). We are running v7.1.1 2016-05-26, current v9.2.0 2016-08-25.
+
+_Currently we just manually upgrade (use min versions) but we should investigate moving to node or bower_
