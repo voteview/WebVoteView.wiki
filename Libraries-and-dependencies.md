@@ -10,7 +10,7 @@ _To upgrade Ubuntu, use **sudo do-release-upgrade**. But probably check that the
 ### Services
 - [nginx](https://nginx.org/en/) (web server). We are running v1.4.6 2014-03-04. Current is v1.11.4 2016-09-13. Upgrade through apt. 
 - [uwsgi](https://github.com/unbit/uwsgi) (how nginx runs Python scripts). We are running v1.9.17.1 2013-09-24, current v2.0.13.1 2016-05-12.
-- [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12 2013-07-19, which is the current production version. Possible migration path as it deprecates: Flask. This will break some of our tpl files, as well as our app.py. 
+- [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12.9 2015-10-24, which is the current production version. Possible migration path as it deprecates: Flask. This will break some of our tpl files, as well as our app.py. 
 - [Python](https://www.python.org/) (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.12 2016-06-25.
 - [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.9 2016-08-16, which is the current version.
 - [Let's Encrypt](https://letsencrypt.org/) (HTTPs). This autoupdates when it runs.
