@@ -16,7 +16,7 @@ _To upgrade Ubuntu, use **sudo do-release-upgrade**. But probably check that the
 - [Let's Encrypt](https://letsencrypt.org/) (HTTPs). This autoupdates when it runs.
 - [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
 
-_Most of these libraries should only be updated through **apt-get update && apt-get upgrade**_
+_Most of these libraries should only be updated through **sudo apt-get update && apt-get upgrade**_
 
 ### Javascript Frameworks
 - [bootstrap](https://github.com/twbs/bootstrap). We are running v3.2.0 2014-06-26, current v3.3.7 2016-07-25.
