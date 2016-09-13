@@ -29,3 +29,7 @@ _Most of these libraries should only be updated through **apt-get update && apt-
 - [bootstrap-slider](https://github.com/seiyria/bootstrap-slider). We are running v7.1.1 2016-05-26, current v9.2.0 2016-08-25.
 
 _Currently we just manually upgrade (use min versions) but we should investigate moving to node or bower_
+
+### Python Modules
+
+Todo
