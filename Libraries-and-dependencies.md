@@ -33,6 +33,16 @@ _Most of these libraries should only be updated through **sudo apt-get update &&
 _Currently we just manually upgrade (use min versions) but we should investigate moving to node_
 
 ### Python Modules
+- fuzzywuzzy. Running 0.5.1.
+- pymongo. Running 3.2.2
+- xlwt. Running 1.00
+- cStringIO.
+- requests.
+- email_validator
+- hashlib
+- uuid
+
+_This should be updated with **pip**. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
 
 Todo
 
