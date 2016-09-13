@@ -13,7 +13,8 @@ VERSION NUMBERS AS OF **2016-09-13**
 - MongoDB (Database layer). We are running v3.2.9 2016-08-16, which is the current version.
 - Let's Encrypt (HTTPs). This autoupdates when it runs.
 - git -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
-Most of these libraries should only be updated through **apt-get update && apt-get upgrade**
+
+_Most of these libraries should only be updated through **apt-get update && apt-get upgrade**_
 
 ### Javascript Frameworks
 - [bootstrap](https://github.com/twbs/bootstrap). We are running v3.2.0 2014-06-26, current v3.3.7 2016-07-25.
