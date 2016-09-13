@@ -33,12 +33,12 @@ _Most of these libraries should only be updated through **sudo apt-get update &&
 _Currently we just manually upgrade (use min versions) but we should investigate moving to node_
 
 ### Python Modules
-- Bottle (as above). Running 0.12.
-- fuzzywuzzy. Running 0.10.0.
-- pymongo. Running 3.2.2.
-- requests. Running 2.10.0.
-- xlwt. Running 1.0.0.
-- email_validator. Running 1.0.1.
+- Bottle (as above). Running 0.12.0. Current 0.12.9. 
+- fuzzywuzzy. Running 0.10.0. Current 0.11.1.
+- pymongo. Running 3.2.2. Current 3.3.0.
+- requests. Running 2.10.0. Current 2.11.1.
+- xlwt. Running 1.0.0. Current 1.1.2.
+- email_validator. Running 1.0.1. Current.
 
 _This should be updated with **pip**. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
 
