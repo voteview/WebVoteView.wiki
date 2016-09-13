@@ -11,10 +11,10 @@ _To upgrade Ubuntu, use **sudo do-release-upgrade**. But probably check that the
 - [nginx](https://nginx.org/en/) (web server). We are running v1.4.6 2014-03-04. Current is v1.11.4 2016-09-13. Upgrade through apt. 
 - [uwsgi](https://github.com/unbit/uwsgi) (how nginx runs Python scripts). We are running v1.9.17.1 2013-09-24, current v2.0.13.1 2016-05-12.
 - [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12 2013-07-19, which is the current production version. Possible migration path as it deprecates: Flask. This will break some of our tpl files, as well as our app.py. 
-- Python (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.12 2016-06-25.
-- MongoDB (Database layer). We are running v3.2.9 2016-08-16, which is the current version.
-- Let's Encrypt (HTTPs). This autoupdates when it runs.
-- git -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
+- [Python](https://www.python.org/) (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.12 2016-06-25.
+- [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.9 2016-08-16, which is the current version.
+- [Let's Encrypt](https://letsencrypt.org/) (HTTPs). This autoupdates when it runs.
+- [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
 
 _Most of these libraries should only be updated through **apt-get update && apt-get upgrade**_
 
