@@ -40,7 +40,7 @@ _Currently we just manually upgrade (use min versions) but we should investigate
 - xlwt. Running 1.1.2, current.
 - email_validator. Running 1.0.1, current.
 
-_This should be updated with **sudo pip install _packagename_ --upgrade**. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
+_This should be updated with **sudo pip install <packagename> --upgrade**. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
 
 ### Misc
 
