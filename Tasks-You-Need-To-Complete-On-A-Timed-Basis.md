@@ -1,0 +1,11 @@
+### Every Special Election / New Congressperson
+
+### Every Year
+- Ensure that the US state boundaries have not changed since last time, and if they have, regenerate **/static/json/states_all.json**.
+- Ensure that even if boundaries have not changed, that the boundaries listed in **/static/json/states_all.json** are not "expired" (this will result in a blank map appearing for the party control map)
+
+### Every Election
+
+
+### Every Presidential Election
+- If the Vice President has changed or is vacant since the previous election, update the "Control of Vice Presidency" code in **/static/js/congress.js**.
