@@ -6,3 +6,5 @@
 | Light Blue | #00a5e5 |
 | Gold Accent | #ffb300 |
 | Yellow Accent | #ffff00 |
+
+http://brand.ucla.edu/brand/print/brand-colors/
