@@ -15,6 +15,7 @@ _To upgrade Ubuntu, use **sudo do-release-upgrade**. But probably check that the
 - [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.9 2016-08-16, which is the current version.
 - [Let's Encrypt](https://letsencrypt.org/) (HTTPs). This autoupdates when it runs.
 - [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
+- [denyhosts](https://github.com/denyhosts/denyhosts) (SSH security). We are running version v3.0, which is the current production version.
 
 _Most of these libraries should only be updated through **sudo apt-get update && apt-get upgrade**. It is OK for some of these to be older versions--we are using the production versions Ubuntu ships with, and that's fine._
 
