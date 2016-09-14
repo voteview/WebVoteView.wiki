@@ -1,4 +1,6 @@
 ### Every Special Election / New Congressperson
+- Assign a new ICPSR number (No process for this yet)
+- Scrape biographical info and photo for the newly elected (No process for this yet)
 
 ### Every Year
 - Update the Wiki page for libraries and dependencies, evaluate whether any libraries require upgrades
@@ -6,7 +8,7 @@
 - Ensure that even if boundaries have not changed, that the boundaries listed in **/static/json/states_all.json** are not "expired" (this will result in a blank map appearing for the party control map)
 
 ### Every Election
-
+- Follow special election procedures above for each member
 
 ### Every Presidential Election
 - If the Vice President has changed or is vacant since the previous election, update the "Control of Vice Presidency" code in **/static/js/congress.js**.
