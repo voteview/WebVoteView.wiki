@@ -33,7 +33,7 @@ _Most of these libraries should only be updated through **sudo apt-get update &&
 - [sprintf.js](https://github.com/alexei/sprintf.js/). We are running v1.0.03 2015-07-10, the current version.
 - [topojson](https://github.com/mbostock/topojson). We are running v1.6.27 2016-09-07, the current version.
 
-_Currently we just manually upgrade (use min versions) but we should investigate moving to node_
+_Currently we just manually upgrade (use min versions) but we should investigate moving to NPM+Browserify. **For manual upgrades please ensure that there are neither API changes nor breaking CSS changes.**_
 
 ### Python Modules
 - Bottle (as above). Running 0.12.9, current.
