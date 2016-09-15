@@ -21,13 +21,13 @@ _Most of these libraries should only be updated through **sudo apt-get update &&
 
 ### Javascript Frameworks
 - [bootstrap](https://github.com/twbs/bootstrap). We are running v3.2.0 2014-06-26, current v3.3.7 2016-07-25.
-- [bootstrap-slider](https://github.com/seiyria/bootstrap-slider). We are running v9.2.0 2016-08-25, which is the current version.
+- [bootstrap-slider](https://github.com/seiyria/bootstrap-slider). We are running v7.1.1 2016-05-26, current v9.2.0 2016-08-25. **Note: Upgrading will cause a breaking CSS change, do not upgrade without fixing CSS.**
 - [clipboard.js](https://github.com/zenorocha/clipboard.js/). We are running v1.5.12 2016-06-09, which is the current version.
 - [crossfilter](https://github.com/crossfilter/crossfilter) -- do not confuse with the deprecated square crossfilter. We are running v1.3.14 2016-06-09, v1.4 alpha releases going on now.
 - [d3](https://github.com/d3/d3). We are running v3.5.17 2016-05-04, the last v3 patch, current v4.2.3 2016-09-13.
 - [d3-queue](https://github.com/d3/d3-queue). We are running v1.2.2 2016-01-25, the last v1 patch, current v3.0.3 2016-08-15.
 - [d3-tip](https://github.com/Caged/d3-tip). We have no version information. This should probably be investigated.
-- [dc.js](https://github.com/dc-js/dc.js). We are runnning v2.00-beta.11 2015-06-01, current v2.00-beta.26 2016-02-11. **We should get to at least beta 19 for big speed improvements, but this has a breaking change to dc.css that we need to sort out.**
+- [dc.js](https://github.com/dc-js/dc.js). We are runnning v2.00-beta.19 2015-09-128, current v2.00-beta.26 2016-02-11.
 - [jquery](https://github.com/jquery/jquery). We are running v1.11.1 2014-05-01, current either v1.12.4 2016-05-20 or v3.1.0 2016-07-07 (look into this, I think there are probably backwards incompatible upgrades).
 - [js-cookie](https://github.com/js-cookie/js-cookie). We are running v2.1.3 2016-09-01, the current version.
 - [sprintf.js](https://github.com/alexei/sprintf.js/). We are running v1.0.03 2015-07-10, the current version.
