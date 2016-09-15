@@ -30,6 +30,7 @@ _Most of these libraries should only be updated through **sudo apt-get update &&
 - [dc.js](https://github.com/dc-js/dc.js). We are runnning v2.00-beta.11 2015-06-01, current v2.00-beta.26 2016-02-11. **We should get to at least beta 19 for big speed improvements, but this has a breaking change to dc.css that we need to sort out.**
 - [jquery](https://github.com/jquery/jquery). We are running v1.11.1 2014-05-01, current either v1.12.4 2016-05-20 or v3.1.0 2016-07-07 (look into this, I think there are probably backwards incompatible upgrades).
 - [js-cookie](https://github.com/js-cookie/js-cookie). We are running v2.1.3 2016-09-01, the current version.
+- [sprintf.js](https://github.com/alexei/sprintf.js/). We are running v1.0.03 2015-07-10, the current version.
 - [topojson](https://github.com/mbostock/topojson). We are running v1.6.27 2016-09-07, the current version.
 
 _Currently we just manually upgrade (use min versions) but we should investigate moving to node_
