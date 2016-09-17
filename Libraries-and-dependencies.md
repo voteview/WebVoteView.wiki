@@ -13,7 +13,7 @@ _To upgrade Ubuntu, use **sudo do-release-upgrade**. I've contacted Joe Luk at S
 - [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12.9 2015-10-24, which is the current production version. Possible migration path as it deprecates: Flask. This will break some of our tpl files, as well as our app.py. 
 - [Python](https://www.python.org/) (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.12 2016-06-25.
 - [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.9 2016-08-16, which is the current version.
-- [Let's Encrypt](https://letsencrypt.org/) (HTTPs). This autoupdates when it runs.
+- [Let's Encrypt](https://letsencrypt.org/) (HTTPS). This autoupdates when it runs.
 - [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
 - [denyhosts](https://github.com/denyhosts/denyhosts) (SSH security). We are running version v3.0, which is the current production version.
 
