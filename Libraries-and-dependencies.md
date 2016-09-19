@@ -5,7 +5,7 @@ VERSION NUMBERS AS OF **2016-09-14**
 ### OS
 - [Ubuntu](http://www.ubuntu.com/). We are running v14.04.5 LTS 2016-08-04. **END OF LIFE APRIL 2019 IMPORTANT**. Current release v16.04.1 2016-07-21.
 
-_To upgrade Ubuntu, use **sudo do-release-upgrade**. I've contacted Joe Luk at SSC to see if distro upgrades are fine on our virtualization system, I'll edit when I hear back from him._
+_To upgrade Ubuntu, use **sudo do-release-upgrade**. Joe Luk at SSC confirms that Ubuntu 16.04 runs fine on their virtualization setup, but says people should follow up with him to ensure that stuff like startup daemons are correctly configured post upgrade._
 
 ### Services
 - [nginx](https://nginx.org/en/) (web server). We are running v1.4.6 2014-03-04. Current is v1.11.4 2016-09-13. Upgrade through apt. 
