@@ -1,0 +1,8 @@
+To stop the site:
+`sudo service nginx stop`
+
+To do a quick reload of Bottle/UWSGI (for code changes to model or app.py)
+`sudo touch /etc/uwsgi/reboot`
+
+To deploy, connect to the production server and run:
+`/var/www/DEPLOY`
