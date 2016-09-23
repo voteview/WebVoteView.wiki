@@ -5,7 +5,7 @@ VERSION NUMBERS AS OF **2016-09-14**
 ### OS
 - [Ubuntu](http://www.ubuntu.com/). We are running v14.04.5 LTS 2016-08-04. **END OF LIFE APRIL 2019 IMPORTANT**. Current release v16.04.1 2016-07-21.
 
-_To upgrade Ubuntu, use **sudo do-release-upgrade**. Joe Luk at SSC confirms that Ubuntu 16.04 runs fine on their virtualization setup, but says people should follow up with him to ensure that stuff like startup daemons are correctly configured post upgrade._
+_To upgrade Ubuntu, use `sudo do-release-upgrade`. Joe Luk at SSC confirms that Ubuntu 16.04 runs fine on their virtualization setup, but says people should follow up with him to ensure that stuff like startup daemons are correctly configured post upgrade._
 
 ### Services
 - [nginx](https://nginx.org/en/) (web server). We are running v1.4.6 2014-03-04. Current is v1.11.4 2016-09-13. Upgrade through apt. 
@@ -17,7 +17,7 @@ _To upgrade Ubuntu, use **sudo do-release-upgrade**. Joe Luk at SSC confirms tha
 - [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
 - [denyhosts](https://github.com/denyhosts/denyhosts) (SSH security). We are running version v3.0, which is the current production version.
 
-_Most of these libraries should only be updated through **sudo apt-get update && apt-get upgrade**. It is OK for some of these to be older versions--we are using the production versions Ubuntu ships with, and that's fine._
+_Most of these libraries should only be updated through `sudo apt-get update && apt-get upgrade`. It is OK for some of these to be older versions--we are using the production versions Ubuntu ships with, and that's fine._
 
 ### Javascript Frameworks
 - [bootstrap](https://github.com/twbs/bootstrap). We are running v3.2.0 2014-06-26, current v3.3.7 2016-07-25.
@@ -43,7 +43,9 @@ _Currently we just manually upgrade (use min versions) but we should investigate
 - xlwt. Running 1.1.2, current.
 - email_validator. Running 1.0.1, current.
 
-_This should be updated with **sudo pip install <packagename> --upgrade**. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
+_This should be updated with `sudo pip install <packagename> --upgrade`. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
+
+You can generate a list of our python module requirements by running `/usr/scripts/pythonDependencies/generateDependenciesSite` which will update requirements.txt in **/var/www/voteview/setup/requirements.txt**
 
 ### Misc
 
