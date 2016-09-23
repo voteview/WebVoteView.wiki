@@ -45,7 +45,7 @@ _Currently we just manually upgrade (use min versions) but we should investigate
 
 _This should be updated with `sudo pip install <packagename> --upgrade`. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
 
-You can generate a list of our python module requirements by running `/usr/scripts/pythonDependencies/generateDependenciesSite` which will update requirements.txt in **/var/www/voteview/setup/requirements.txt**
+You can generate a list of our python module requirements by running `/usr/scripts/pythonDependencies/generateDependenciesSite` which will update requirements.txt in **/var/www/voteview/setup/requirements.txt**. This will only include dependencies for the website, not other packages installed. It does this by itemizing every import on the website, and then comparing against all installed external dependencies.
 
 ### Misc
 
