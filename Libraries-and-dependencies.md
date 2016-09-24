@@ -29,6 +29,7 @@ _Most of these libraries should only be updated through `sudo apt-get update && 
 - [d3-tip](https://github.com/Caged/d3-tip). We have no version information. This should probably be investigated.
 - [dc.js](https://github.com/dc-js/dc.js). We are runnning v2.00-beta.19 2015-09-128, current v2.00-beta.26 2016-02-11.
 - [jquery](https://github.com/jquery/jquery). We are running v1.11.1 2014-05-01, current either v1.12.4 2016-05-20 or v3.1.0 2016-07-07 (look into this, I think there are probably backwards incompatible upgrades).
+- [jquery.tablesort](https://github.com/christianbach/tablesorter). We are running v2.0.5b 2015. This is the current version; project seems abandoned and code may break as jquery updates or deprecates features it relies on.
 - [js-cookie](https://github.com/js-cookie/js-cookie). We are running v2.1.3 2016-09-01, the current version.
 - [sprintf.js](https://github.com/alexei/sprintf.js/). We are running v1.0.03 2015-07-10, the current version.
 - [topojson](https://github.com/mbostock/topojson). We are running v1.6.27 2016-09-07, the current version.
