@@ -8,12 +8,12 @@ VERSION NUMBERS AS OF **2016-09-14**
 _To upgrade Ubuntu, use `sudo do-release-upgrade`. Joe Luk at SSC confirms that Ubuntu 16.04 runs fine on their virtualization setup, but says people should follow up with him to ensure that stuff like startup daemons are correctly configured post upgrade._
 
 ### Services
-- [nginx](https://nginx.org/en/) (web server). We are running v1.10.1 2016-05-31. [apt to upgrade; but on new deployments needs a custom repo to get current versions](http://opensourceeducation.net/updating-nginx-1-4-6-to-1-8-x-on-ubuntu-14-04-and-fixing-limit_zone-errors/), which is the current production version 
+- [nginx](https://nginx.org/en/) (web server). We are running a custom version of v1.10.1 2016-05-31. You can use apt to upgrade nginx normally. For notes on the custom version and how to deploy the custom version to new server installs, click [here](../Instructions-for-upgrading-NGINX-to-allow-HTTP2-support-on-Ubuntu-14.04)
 - [uwsgi](https://github.com/unbit/uwsgi) (how nginx runs Python scripts). We are running v1.9.17.1 2013-09-24, current v2.0.13.1 2016-05-12.
-- [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12.9 2015-10-24, which is the current production version. Possible migration path as it deprecates: Flask. This will break some of our tpl files, as well as our app.py. 
+- [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12.9 2015-10-24, which is the current production version. There is some reasonable concern that Bottle is deprecated in favour of Flask, a Fork with more robust featureset. We're OK for now. If we do migrate, this will break some of our tpl files, as well as potentially some elements of app.py. Please ensure migration is safe before migrating.
 - [Python](https://www.python.org/) (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.12 2016-06-25.
 - [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.9 2016-08-16, which is the current version.
-- [Let's Encrypt](https://letsencrypt.org/) (HTTPS). This autoupdates when it runs.
+- [Let's Encrypt](https://letsencrypt.org/) (HTTPS certificate signing). This autoupdates when it runs.
 - [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
 - [denyhosts](https://github.com/denyhosts/denyhosts) (SSH security). We are running version v3.0, which is the current production version.
 
@@ -43,7 +43,7 @@ _Currently we just manually upgrade (use min versions) but we should investigate
 - xlwt. Running 1.1.2, current.
 - email_validator. Running 1.0.1, current.
 
-_This should be updated with `sudo pip install <packagename> --upgrade`. Make sure that you do not list dependencies for the metadata generators here--these should just be the packages required to run WebVoteView itself._
+_This should be updated with `sudo pip install <packagename> --upgrade`._
 
 You can generate a list of our python module requirements by running `/usr/scripts/pythonDependencies/generateDependenciesSite` which will update requirements.txt in **/var/www/voteview/setup/requirements.txt**. This will only include dependencies for the website, not other packages installed. It does this by itemizing every import on the website, and then comparing against all installed external dependencies.
 
