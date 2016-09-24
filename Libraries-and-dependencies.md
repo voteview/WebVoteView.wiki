@@ -8,7 +8,7 @@ VERSION NUMBERS AS OF **2016-09-14**
 _To upgrade Ubuntu, use `sudo do-release-upgrade`. Joe Luk at SSC confirms that Ubuntu 16.04 runs fine on their virtualization setup, but says people should follow up with him to ensure that stuff like startup daemons are correctly configured post upgrade._
 
 ### Services
-- [nginx](https://nginx.org/en/) (web server). We are running v1.4.6 2014-03-04. Current is v1.11.4 2016-09-13. Upgrade through apt. **SIGNIFICANT speed improvements if we can get to 1.9.5 (http2 support)**
+- [nginx](https://nginx.org/en/) (web server). We are running v1.10.1 2016-05-31. [apt to upgrade; but on new deployments needs a custom repo to get current versions.](http://opensourceeducation.net/updating-nginx-1-4-6-to-1-8-x-on-ubuntu-14-04-and-fixing-limit_zone-errors/). 
 - [uwsgi](https://github.com/unbit/uwsgi) (how nginx runs Python scripts). We are running v1.9.17.1 2013-09-24, current v2.0.13.1 2016-05-12.
 - [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12.9 2015-10-24, which is the current production version. Possible migration path as it deprecates: Flask. This will break some of our tpl files, as well as our app.py. 
 - [Python](https://www.python.org/) (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.12 2016-06-25.
