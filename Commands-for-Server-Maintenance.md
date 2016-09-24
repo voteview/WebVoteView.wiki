@@ -7,5 +7,5 @@ To restart the site:
 To do a quick reload of Bottle/UWSGI (for code changes to model or app.py)
 `sudo touch /etc/uwsgi/reboot`
 
-To deploy, connect to the production server and run:
+To deploy, connect to the production server and run as root:
 `/var/www/DEPLOY`
