@@ -1,6 +1,6 @@
 We should keep track of the versions we are running, the current versions, whether the framework is supported or deprecated by its developers, and what our upgrade path is.
 
-VERSION NUMBERS AS OF **2016-09-14**
+VERSION NUMBERS AS OF **2016-10-12**
 
 ### OS
 - [Ubuntu](http://www.ubuntu.com/). We are running v14.04.5 LTS 2016-08-04. **END OF LIFE APRIL 2019 IMPORTANT**. Current release v16.04.1 2016-07-21.
@@ -12,9 +12,9 @@ _To upgrade Ubuntu, use `sudo do-release-upgrade`. Joe Luk at SSC confirms that 
 - [uwsgi](https://github.com/unbit/uwsgi) (how nginx runs Python scripts). We are running v1.9.17.1 2013-09-24, current v2.0.13.1 2016-05-12.
 - [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12.9 2015-10-24, which is the current production version. There is some reasonable concern that Bottle is deprecated in favour of Flask, a Fork with more robust featureset. We're OK for now. If we do migrate, this will break some of our tpl files, as well as potentially some elements of app.py. Please ensure migration is safe before migrating.
 - [Python](https://www.python.org/) (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.12 2016-06-25.
-- [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.9 2016-08-16, which is the current version.
+- [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.10 2016-09-30, which is the current version.
 - [Let's Encrypt](https://letsencrypt.org/) (HTTPS certificate signing). This autoupdates when it runs.
-- [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.9.3 of git, current is v2.10.0 2016-09-02.
+- [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.10.1 of git (2016-10-03), which is current.
 - [denyhosts](https://github.com/denyhosts/denyhosts) (SSH security). We are running version v3.0, which is the current production version.
 
 _Most of these libraries should only be updated through `sudo apt-get update && apt-get upgrade`. It is OK for some of these to be older versions--we are using the production versions Ubuntu ships with, and that's fine._
