@@ -39,7 +39,7 @@ _Currently we just manually upgrade (use min versions) but we should investigate
 ### Python Modules
 - Bottle (as above). Running 0.12.9, current.
 - fuzzywuzzy. Running 0.11.1, current.
-- pymongo. Running 3.3.0, current.
+- pymongo. Running 3.3.1, current.
 - requests. Running 2.11.1, current.
 - xlwt. Running 1.1.2, current.
 - email_validator. Running 1.0.1, current.
