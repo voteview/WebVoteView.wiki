@@ -22,7 +22,7 @@ _Most of these libraries should only be updated through `sudo apt-get update && 
 ### Javascript Frameworks
 - [bootstrap](https://github.com/twbs/bootstrap). We are running v3.2.0 2014-06-26, current v3.3.7 2016-07-25.
 - [bootstrap-slider](https://github.com/seiyria/bootstrap-slider). We are running v7.1.1 2016-05-26, current v9.2.0 2016-08-25. **Note: Upgrading will cause a breaking CSS change, do not upgrade without fixing CSS.**
-- [clipboard.js](https://github.com/zenorocha/clipboard.js/). We are running v1.5.12 2016-06-09, which is the current version.
+- [clipboard.js](https://github.com/zenorocha/clipboard.js/). We are running v1.5.15 2016-10-22, which is the current version.
 - [crossfilter](https://github.com/crossfilter/crossfilter) -- do not confuse with the deprecated square crossfilter. We are running v1.3.14 2016-06-09, v1.4 alpha releases going on now.
 - [d3](https://github.com/d3/d3). We are running v3.5.17 2016-05-04, the last v3 patch, current v4.2.3 2016-09-13.
 - [d3-queue](https://github.com/d3/d3-queue). We are running v1.2.2 2016-01-25, the last v1 patch, current v3.0.3 2016-08-15.
