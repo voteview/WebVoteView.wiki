@@ -1,3 +1,6 @@
+To restart the mongod server:
+`sudo service mongod restart`
+
 To stop the site:
 `sudo service nginx stop`
 
@@ -9,3 +12,4 @@ To do a quick reload of Bottle/UWSGI (for code changes to model or app.py)
 
 To deploy, connect to the production server and run as root:
 `/var/www/DEPLOY`
+
