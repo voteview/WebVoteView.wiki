@@ -6,5 +6,7 @@ touch `/var/www/voteview/static/maintenance`
 To take the site out of maintenance mode:
 rm `/var/www/voteview/static/maintenance`
 
+**NOTE:** You do not need to restart anything--maintenance mode takes effect IMMEDIATELY.
+
 The contents of the maintenance page are located at:
 `/var/www/voteview/static/maintenance.html`
