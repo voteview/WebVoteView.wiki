@@ -1,6 +1,6 @@
 We should keep track of the versions we are running, the current versions, whether the framework is supported or deprecated by its developers, and what our upgrade path is.
 
-VERSION NUMBERS AS OF **2016-10-12**
+VERSION NUMBERS AS OF **2017-01-10**
 
 ### OS
 - [Ubuntu](http://www.ubuntu.com/). We are running v14.04.5 LTS 2016-08-04. **END OF LIFE APRIL 2019 IMPORTANT**. Current release v16.04.1 2016-07-21.
