@@ -1,6 +1,7 @@
 ### Every Special Election / New Congressperson
-- Assign a new ICPSR number (No process for this yet)
-- Scrape biographical info and photo for the newly elected (No process for this yet)
+- Assign a new ICPSR number [Automated]
+- Scrape biographical info for the newly elected [Automated]
+- Scrape photo for the newly elected [No process for this yet]
 
 ### Every Year
 - Update the Wiki page for libraries and dependencies, evaluate whether any libraries require upgrades
