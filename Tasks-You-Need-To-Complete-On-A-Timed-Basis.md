@@ -10,6 +10,7 @@
 
 ### Every Election
 - Follow special election procedures above for each member
+- Make sure the district geometry is not expired; in Mongo, this is `use district_geog` followed by `db.districts.updateMany({"properties.endcong": OLD_CONGRESS_NUMBER}, {"$set": {"properties.endcong": NumberInt(NEW_CONGRESS_NUMBER)}})`
 
 ### Every Presidential Election
 - If the Vice President has changed or is vacant since the previous election, update the "Control of Vice Presidency" code in **/static/js/congress.js**.
