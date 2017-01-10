@@ -1,4 +1,4 @@
-**This document can be deleted when we upgrade the production server to NGINX 16.04 or higher.**
+**This document can be deleted when we upgrade the production server to Ubuntu 16.04 or higher.**
 
 In order to enable HTTP2 support for improved speed, particularly on JS and image loading, we require NGINX at at least version 1.9.6. Ubuntu 14.04's default is version 1.4. So we need to use an external PPA to upgrade NGINX. However, Chrome does not support HTTP2 unless the server also enables ALPN. ALPN is a feature that is only available with OpenSSL v1.0.2, which is also not available on Ubuntu 14.04. Upgrading OpenSSL manually is a bad idea because almost everything web related on the system dynamically links against OpenSSL (so switching versions can break everything).
 
