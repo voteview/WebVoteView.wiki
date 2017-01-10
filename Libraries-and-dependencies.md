@@ -26,14 +26,14 @@ _Most of these libraries should only be updated through `sudo apt-get update && 
 - [crossfilter](https://github.com/crossfilter/crossfilter) -- do not confuse with the deprecated square crossfilter. We are running v1.3.14 2016-06-09, v1.4 alpha releases going on now.
 - [d3](https://github.com/d3/d3). We are running v3.5.17 2016-05-04, the last v3 patch, current v4.2.3 2016-09-13.
 - [d3-queue](https://github.com/d3/d3-queue). We are running v1.2.2 2016-01-25, the last v1 patch, current v3.0.3 2016-08-15.
-- [d3-tip](https://github.com/Caged/d3-tip). We have no version information. This should probably be investigated.
+- [d3-tip](https://github.com/Caged/d3-tip). We have no version information. This should probably be investigated. Current version is v0.6.7, 2015-05-16.
 - [dc.js](https://github.com/dc-js/dc.js). We are runnning v2.00-beta.19 2015-09-128, current v2.00 (stable; after 33 betas) 2017-01-04
 - [jquery](https://github.com/jquery/jquery). We are running v1.11.1 2014-05-01, current either v1.12.4 2016-05-20 or v3.1.0 2016-07-07 (look into this, I think there are probably backwards incompatible upgrades).
-- [jquery.tablesort](https://github.com/Mottie/tablesorter). We are running v2.27.8 2016-09-29, which is the current version. Note that this is Mottie's fork, not the original project.
+- [jquery.tablesort](https://github.com/Mottie/tablesorter). We are running v2.27.8 2016-09-29, current is v2.28.4 2017-01-06. Note that this is Mottie's fork, not the original project.
 - [js-cookie](https://github.com/js-cookie/js-cookie). We are running v2.1.3 2016-09-01, the current version.
-- [saveSvgAsPng](https://github.com/exupero/saveSvgAsPng). We are running #112 2016-10-27, the current version.
+- [saveSvgAsPng](https://github.com/exupero/saveSvgAsPng). We are running #112 2016-10-27, the current version. Inconsistent version numbers, not super clear if this is something we should follow up on.
 - [sprintf.js](https://github.com/alexei/sprintf.js/). We are running v1.0.03 2015-07-10, the current version.
-- [topojson](https://github.com/mbostock/topojson). We are running v1.6.27 2016-09-07, the current version.
+- [topojson](https://github.com/mbostock/topojson). We are running v1.6.27 2016-09-07, current is v2.2.0 (2016-12-10).
 
 _Currently we just manually upgrade (use min versions) but we should investigate moving to NPM+Browserify. **For manual upgrades please ensure that there are neither API changes nor breaking CSS changes.**_
 
