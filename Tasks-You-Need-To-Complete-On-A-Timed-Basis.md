@@ -1,6 +1,11 @@
+## Automated
+
+Automated jobs are kept in the `voteview` user's `crontab`. To edit, run `sudo crontab -e -u voteview`.
+
+
+## Manual
+
 ### Every Special Election / New Congressperson
-- Assign a new ICPSR number [Automated]
-- Scrape biographical info for the newly elected [Automated]
 - Scrape photo for the newly elected [No process for this yet]
 
 ### Every Year
