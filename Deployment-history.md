@@ -11,3 +11,5 @@ Please edit this Wiki page to reflect recent deployments to production along wit
 **Deployment history:**
 
 1. September 22nd, 2016, 10PM PDT. Deployment verified by AR. 256 seconds.
+2. Some missing here...
+3. January 25th, 2017, 930PM Pakistan Time. Deployment 'verified' by LS. 528 seconds.
