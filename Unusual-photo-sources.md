@@ -5,4 +5,4 @@ Some members have photos taken from sources other than the Bioguide, Congress.go
 | Howard Coffin | 1905 | Findagrave user submission via 1945 Rotarian magazine scan |
 | James P. Scoblick | 8290 | [Newspaper coverage of a criminal conviction](http://thetimes-tribune.com/news/local-history-former-congressman-his-brothers-jailed-after-bank-scam-1.2045214) |
 | Monroe M. Redden | 7774 | [University yearbook](http://www.ncpedia.org/biography/redden-monroe-minor) |
-| Harry Patrick O'Neill | 7078 | [http://www.house.state.pa.us/BMC/Bios/PDF/2151.PDF](State House biography)
+| Harry Patrick O'Neill | 7078 | [State House biography](http://www.house.state.pa.us/BMC/Bios/PDF/2151.PDF)
