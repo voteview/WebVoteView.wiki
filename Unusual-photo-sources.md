@@ -9,5 +9,4 @@ Some members have photos taken from sources other than the Bioguide, Congress.go
 | Several Texas Reps.* | 3874 | ["Representing Texas" book](https://books.google.com/books?id=-14gbMQftG0C) |
 
 
-Texas Reps:
-Ben Hugh Guill, Sam Morris Russell, Nat Patton, Charles South, Clyde Garrett, William McFarlane, Oliver Cross, Sterling Strong, George Terrell, Robert Q. Lee, Augustus McCloskey, Jucian Parrish, Alexander Gregg, Martin Dies (1870-1922).
+**Texas Reps:** Ben Hugh Guill, Sam Morris Russell, Nat Patton, Charles South, Clyde Garrett, William McFarlane, Oliver Cross, Sterling Strong, George Terrell, Robert Q. Lee, Augustus McCloskey, Jucian Parrish, Alexander Gregg, Martin Dies (1870-1922).
