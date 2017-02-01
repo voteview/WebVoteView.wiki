@@ -11,4 +11,4 @@ Some members have photos taken from sources other than the Bioguide, Congress.go
 
 **Texas Reps:** Ben Hugh Guill, Sam Morris Russell, Nat Patton, Charles South, Clyde Garrett, William McFarlane, Oliver Cross, Sterling Strong, George Terrell, Robert Q. Lee, Augustus McCloskey, Jucian Parrish, Alexander Gregg, Martin Dies (1870-1922), Alexander Gregg, James Cyclone Davis, Robert Lively, Gordon Russell, Scott Field, Moses Broocks, Robert Burke, Reese De Graffenreid, Dudley Wooten, Robert Hawley, John Cranford, Miles Crowley, Littleton Moore, John Long, James Miler, Olin Wellborn, James Jones, Christopher Uson, Gustave Schleicher, De Witt Giddings, Asa Willie, William McLean, William Herndon, William Clark, John Conner, Lemuel Evans, George Smyth, Volney Howard, David Kaufman, Timothy Pilsbury
 
-**PA Reps:** Harry Patrick O'Neill, Daniel Hoch, Michael Muldowney, Cyrus Palmer
+**PA Reps:** Harry Patrick O'Neill, Daniel Hoch, Michael Muldowney, Cyrus Palmer, Solomon North, Franklin Dershem, A.F. Cooper, Alfred Buckwater Garner --> Done back to 58th congress, keep checking.
