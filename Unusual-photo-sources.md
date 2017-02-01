@@ -8,7 +8,7 @@ Some members have photos taken from sources other than the Bioguide, Congress.go
 | Several PA Reps.* | - | [State House biography](http://www.legis.state.pa.us/cfdocs/legis/BiosHistory/ViewAll.cfm?body=H) |
 | Several Texas Reps.* | - | ["Representing Texas" book](https://books.google.com/books?id=-14gbMQftG0C) |
 | Nathaniel Chipman | 1706 | Findagrave user submission via Henry Sheldon Museum of Vermont History |
-
+| Robert Henry Golsborough | 3655 | [Portrait by Charles Wilson Peale, public domain](https://www.wikiart.org/en/charles-willson-peale/robert-goldsborough-and-family-1787) |
 
 **Texas Reps:** Ben Hugh Guill, Sam Morris Russell, Nat Patton, Charles South, Clyde Garrett, William McFarlane, Oliver Cross, Sterling Strong, George Terrell, Robert Q. Lee, Augustus McCloskey, Jucian Parrish, Alexander Gregg, Martin Dies (1870-1922), Alexander Gregg, James Cyclone Davis, Robert Lively, Gordon Russell, Scott Field, Moses Broocks, Robert Burke, Reese De Graffenreid, Dudley Wooten, Robert Hawley, John Cranford, Miles Crowley, Littleton Moore, John Long, James Miler, Olin Wellborn, James Jones, Christopher Uson, Gustave Schleicher, De Witt Giddings, Asa Willie, William McLean, William Herndon, William Clark, John Conner, Lemuel Evans, George Smyth, Volney Howard, David Kaufman, Timothy Pilsbury
 
