@@ -5,8 +5,10 @@ Some members have photos taken from sources other than the Bioguide, Congress.go
 | Howard Coffin | 1905 | Findagrave user submission via 1945 Rotarian magazine scan |
 | James P. Scoblick | 8290 | [Newspaper coverage of a criminal conviction](http://thetimes-tribune.com/news/local-history-former-congressman-his-brothers-jailed-after-bank-scam-1.2045214) |
 | Monroe M. Redden | 7774 | [University yearbook](http://www.ncpedia.org/biography/redden-monroe-minor) |
-| Harry Patrick O'Neill | 7078 | [State House biography](http://www.house.state.pa.us/BMC/Bios/PDF/2151.PDF) |
+| Several PA Reps | - | [State House biography](http://www.legis.state.pa.us/cfdocs/legis/BiosHistory/ViewAll.cfm?body=H) |
 | Several Texas Reps.* | 3874 | ["Representing Texas" book](https://books.google.com/books?id=-14gbMQftG0C) |
 
 
 **Texas Reps:** Ben Hugh Guill, Sam Morris Russell, Nat Patton, Charles South, Clyde Garrett, William McFarlane, Oliver Cross, Sterling Strong, George Terrell, Robert Q. Lee, Augustus McCloskey, Jucian Parrish, Alexander Gregg, Martin Dies (1870-1922), Alexander Gregg, James Cyclone Davis, Robert Lively, Gordon Russell, Scott Field, Moses Broocks, Robert Burke, Reese De Graffenreid, Dudley Wooten, Robert Hawley, John Cranford, Miles Crowley, Littleton Moore, John Long, James Miler, Olin Wellborn, James Jones, Christopher Uson, Gustave Schleicher, De Witt Giddings, Asa Willie, William McLean, William Herndon, William Clark, John Conner, Lemuel Evans, George Smyth, Volney Howard, David Kaufman, Timothy Pilsbury
+
+**PA Reps:** Harry Patrick O'Neill, Daniel Hoch, Michael Muldowney
