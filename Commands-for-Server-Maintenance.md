@@ -15,7 +15,6 @@ To edit the NGINX site configuration (development server only):
 Edit the file config-input; all production-only directives should go in the production block, all development-only directives should go in the development block. Run `/usr/scripts/manage_nginx_config/generateFiles.py` to put output in out folder. Deploy these files onto dev and production as needed.
 
 #### Deployments
-Full deployment: to deploy, first ensure that the dev branch of WebVoteView is pulled into master, and then connect to the production server and run as root:
-`/var/www/DEPLOY`
+Full deployment: to deploy, first ensure that the dev branch of WebVoteView is pulled into master, and then connect to the production server and run as root: `/var/www/DEPLOY`. This will move over all of the code and the entire mongo db to the production server.
 
-Patch deployment: connect to the production server and run as root `/var/www/DEPLOY_HOURLY` (there should be a cron job doing this already)
+Patch deployment: connect to the production server and run as root `/var/www/DEPLOY_HOURLY`. There should be a cron job doing this already. It will check for the existence of `/usr/scripts/voteview_metadata/hourly_backup/patch.zip` which is created by a call to `READ_MANIFEST` in that same folder which is supposed to be called by `/usr/scripts/voteview_metadata/updateDB/UPDATE`.
