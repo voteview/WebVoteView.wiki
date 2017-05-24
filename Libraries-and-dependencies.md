@@ -37,13 +37,15 @@ _Most of these libraries should only be updated through `sudo apt-get update && 
 
 _Currently we just manually upgrade (use min versions) but we should investigate moving to NPM+Browserify. **For manual upgrades please ensure that there are neither API changes nor breaking CSS changes.**_
 
-### Python Modules (Current as of 2017-01-10)
+### Python Modules (Current as of 2017-05-23)
 - Bottle (as above). Running 0.12.13, current.
-- fuzzywuzzy. Running 0.14, current.
-- pymongo. Running 3.3.1, current.
-- requests. Running 2.12.4, current.
-- xlwt. Running 1.2.0, current.
 - email_validator. Running 1.0.2, current.
+- fuzzywuzzy. Running 0.15, current.
+- pymongo. Running 3.4.0, current.
+- requests. Running 2.14.2, current.
+- titlecase. Running 0.10.0, current.
+- Unidecode. Running 0.4.20, current.
+- xlwt. Running 1.2.0, current.
 
 _This should be updated with `sudo pip install <packagename> --upgrade`._
 
