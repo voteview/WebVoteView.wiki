@@ -14,6 +14,7 @@ Automated jobs are kept in the `voteview` user's `crontab`. To edit, run `sudo c
 - Ensure that even if boundaries have not changed, that the boundaries listed in **/static/json/states_all.json** are not "expired" (this will result in a blank map appearing for the party control map)
 
 ### Every Election
+- There are some manual places where the current congress is hardcoded. We want to minimize these, but for now: `grep -rnw ./model -e '115'` `grep -rnw ./static/js -e '115'`.
 - Follow special election procedures above for each member
 - Make sure the district geometry is not expired; in Mongo, this is `use district_geog` followed by `db.districts.updateMany({"properties.endcong": OLD_CONGRESS_NUMBER}, {"$set": {"properties.endcong": NumberInt(NEW_CONGRESS_NUMBER)}})`
 
