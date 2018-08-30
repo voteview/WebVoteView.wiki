@@ -16,3 +16,4 @@ Code libraries:
 * [saveSvgAsPng](https://github.com/exupero/saveSvgAsPng) by Eric Shull
 * [bootstrap-slider](https://github.com/seiyria/bootstrap-slider) by Kyle Kemp and Rohit Kalkur
 * [js-cookie](https://github.com/js-cookie/js-cookie) by Klaus Hartl and Fagner Brack
+* [bootstrap-datetimepicker](https://github.com/Eonasdan/bootstrap-datetimepicker) by Jonathan Peterson
