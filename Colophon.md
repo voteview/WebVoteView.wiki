@@ -15,4 +15,4 @@ Code libraries:
 * [jQuery](https://github.com/jquery/jquery) by jQuery Foundation
 * [saveSvgAsPng](https://github.com/exupero/saveSvgAsPng) by Eric Shull
 * [bootstrap-slider](https://github.com/seiyria/bootstrap-slider) by Kyle Kemp and Rohit Kalkur
-* [js-cooke](https://github.com/js-cookie/js-cookie) by Klaus Hartl and Fagner Brack
+* [js-cookie](https://github.com/js-cookie/js-cookie) by Klaus Hartl and Fagner Brack
