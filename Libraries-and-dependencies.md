@@ -32,7 +32,7 @@ _Most of these libraries should only be updated through `sudo apt-get update && 
 - [jquery.tablesort](https://github.com/Mottie/tablesorter). We are running v2.27.8 2016-09-29, current is v2.28.4 2017-01-06. Note that this is Mottie's fork, not the original project.
 - [js-cookie](https://github.com/js-cookie/js-cookie). We are running v2.1.3 2016-09-01, the current version.
 - [saveSvgAsPng](https://github.com/exupero/saveSvgAsPng). We are running v1.4.5 2018-06-06, the current version. Inconsistent version numbers, not super clear if this is something we should follow up on.
-- [sprintf.js](https://github.com/alexei/sprintf.js/). We are running v1.0.03 2015-07-10, the current version.
+- [sprintf.js](https://github.com/alexei/sprintf.js/). We are running v1.1.1 2017-05-29, the current version.
 - [topojson](https://github.com/mbostock/topojson). We are running v1.6.27 2016-09-07, current is v2.2.0 (2016-12-10).
 
 _Currently we just manually upgrade (use min versions) but we should investigate moving to NPM+Browserify. **For manual upgrades please ensure that there are neither API changes nor breaking CSS changes.**_
