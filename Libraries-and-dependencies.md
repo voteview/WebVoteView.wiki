@@ -8,7 +8,7 @@ VERSION NUMBERS AS OF **2017-01-10**
 _To upgrade Ubuntu, use `sudo do-release-upgrade`. Joe Luk at SSC confirms that Ubuntu 16.04 runs fine on their virtualization setup, but says people should follow up with him to ensure that stuff like startup daemons are correctly configured post upgrade._
 
 ### Services (As of 2017-01-10)
-- [nginx](https://nginx.org/en/) (web server). We are running a custom version of v1.10.1 2016-05-31. You can use apt to upgrade nginx normally. For notes on the custom version and how to deploy the custom version to new server installs, click [here](../Instructions-for-upgrading-NGINX-to-allow-HTTP2-support-on-Ubuntu-14.04)
+- [nginx](https://nginx.org/en/) (web server). We are running a custom version of v1.10.1 2016-05-31. You can use apt to upgrade nginx normally. For notes on the custom version and how to deploy the custom version to new server installs, click [here](Instructions-for-upgrading-NGINX-to-allow-HTTP2-support-on-Ubuntu-14.04)
 - [uwsgi](https://github.com/unbit/uwsgi) (how nginx runs Python scripts). We are running v1.9.17.1 2013-09-24, current v2.0.13.1 2016-05-12.
 - [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12.13 2017-01-09, which is the current production version. There is some reasonable concern that Bottle is deprecated in favour of Flask, a Fork with more robust featureset. We're OK for now. If we do migrate, this will break some of our tpl files, as well as potentially some elements of app.py. Please ensure migration is safe before migrating.
 - [Python](https://www.python.org/) (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.13 2016-12-17.
