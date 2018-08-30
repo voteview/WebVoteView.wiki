@@ -1,6 +1,6 @@
 We should keep track of the versions we are running, the current versions, whether the framework is supported or deprecated by its developers, and what our upgrade path is.
 
-VERSION NUMBERS AS OF **2017-01-10**
+VERSION NUMBERS AS OF **2018-08-28**
 
 ### OS
 - [Ubuntu](http://www.ubuntu.com/). We are running v14.04.5 LTS 2016-08-04. **END OF LIFE APRIL 2019 IMPORTANT**. Current release v16.04.1 2016-07-21.
@@ -14,7 +14,7 @@ _To upgrade Ubuntu, use `sudo do-release-upgrade`. Joe Luk at SSC confirms that 
 - [Python](https://www.python.org/) (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.13 2016-12-17.
 - [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.11 2016-11-19, which is the current version.
 - [Let's Encrypt](https://letsencrypt.org/) (HTTPS certificate signing). This autoupdates when it runs.
-- [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.11.0 of git (2016-11-29), which is current.
+- [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.18.0 of git (2018-06-21), which is current.
 - [denyhosts](https://github.com/denyhosts/denyhosts) (SSH security). We are running version v3.0, which is the current production version.
 
 _Most of these libraries should only be updated through `sudo apt-get update && apt-get upgrade`. It is OK for some of these to be older versions--we are using the production versions Ubuntu ships with, and that's fine._
