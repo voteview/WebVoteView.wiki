@@ -10,6 +10,9 @@ To restart the site:
 To do a quick reload of Bottle/UWSGI (for code changes to model or app.py)
 `sudo touch /etc/uwsgi/reboot`
 
+If a quick reload is insufficient, try:
+`sudo service uwsgi restart`
+
 To edit the NGINX site configuration (development server only):
 `/usr/scripts/manage_nginx_config/`
 Edit the file config-input; all production-only directives should go in the production block, all development-only directives should go in the development block. Run `/usr/scripts/manage_nginx_config/generateFiles.py` to put output in out folder. Deploy these files onto dev and production as needed.
