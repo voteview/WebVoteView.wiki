@@ -20,6 +20,7 @@ Automated jobs are kept in the `voteview` user's `crontab`. To edit, run `sudo c
 - As soon as the new congress votes, run a full UPDATE script to ensure data is generated for the new congress.
 - Manually check **/static/config.json** to see that the maximum congress number has updated.
 - Optionally, manually update the fallback maximum congress number (used when the above config file cannot be read) by running `grep -rnw ./model -e '116'` and checking places where it is used.
+- If data is out of sync, or if there are any transition issues, edit **/views/header.tpl** to set `transition_alert = 1` to display a banner alerting people there may be some data integrity issues during the transition.
 
 ### Every Presidential Election
 - If the Vice President has changed or is vacant since the previous election, update the "Control of Vice Presidency" code in **/static/js/congress.js**.
