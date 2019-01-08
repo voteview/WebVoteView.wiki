@@ -6,6 +6,7 @@ Automated jobs are kept in the `voteview` user's `crontab`. To edit, run `sudo c
 ## Manual
 
 ### Every Special Election / New Congressperson
+- Wait until congressperson appears, having voted
 - Scrape photo for the newly elected: See the [voteview/member_photos](https://github.com/voteview/member_photos) repository for information.
 
 ### Every Year
