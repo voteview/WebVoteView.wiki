@@ -7,14 +7,14 @@ VERSION NUMBERS AS OF **2018-08-28**
 
 _To upgrade Ubuntu, use `sudo do-release-upgrade`. Joe Luk at SSC confirms that Ubuntu 16.04 runs fine on their virtualization setup, but says people should follow up with him to ensure that stuff like startup daemons are correctly configured post upgrade._
 
-### Services (As of 2017-01-10)
-- [nginx](https://nginx.org/en/) (web server). We are running a custom version of v1.10.1 2016-05-31. You can use apt to upgrade nginx normally. For notes on the custom version and how to deploy the custom version to new server installs, click [here](Instructions-for-upgrading-NGINX-to-allow-HTTP2-support-on-Ubuntu-14.04)
+### Services (As of 2019-05-10)
+- [nginx](https://nginx.org/en/) (web server). We are running a custom version of v1.12.2. You can use apt to upgrade nginx normally. For notes on the custom version and how to deploy the custom version to new server installs, click [here](Instructions-for-upgrading-NGINX-to-allow-HTTP2-support-on-Ubuntu-14.04)
 - [uwsgi](https://github.com/unbit/uwsgi) (how nginx runs Python scripts). We are running v1.9.17.1 2013-09-24, current v2.0.13.1 2016-05-12.
 - [Bottle](http://bottlepy.org/docs/dev/index.html) (templating system and web layer for python). We are running v0.12.13 2017-01-09, which is the current production version. There is some reasonable concern that Bottle is deprecated in favour of Flask, a Fork with more robust featureset. We're OK for now. If we do migrate, this will break some of our tpl files, as well as potentially some elements of app.py. Please ensure migration is safe before migrating.
 - [Python](https://www.python.org/) (scripts and execution). We are running v2.7.6 2015-06-22, current v2.7.13 2016-12-17.
-- [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.11 2016-11-19, which is the current version.
+- [MongoDB](https://www.mongodb.com/) (Database layer). We are running v3.2.22 2018-12-28, which is the current version of 3.2
 - [Let's Encrypt](https://letsencrypt.org/) (HTTPS certificate signing). This autoupdates when it runs.
-- [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.18.0 of git (2018-06-21), which is current.
+- [git](https://git-scm.com/) -> Github (code backup and deployment). We are running v2.21.0 of git (2019-02-24), which is current.
 - [denyhosts](https://github.com/denyhosts/denyhosts) (SSH security). We are running version v3.0, which is the current production version.
 
 _Most of these libraries should only be updated through `sudo apt-get update && apt-get upgrade`. It is OK for some of these to be older versions--we are using the production versions Ubuntu ships with, and that's fine._
