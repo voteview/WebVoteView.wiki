@@ -17,7 +17,7 @@ To edit the NGINX site configuration (development server only):
 `/usr/scripts/manage_nginx_config/`
 Edit the file config-input; all production-only directives should go in the production block, all development-only directives should go in the development block. Run `/usr/scripts/manage_nginx_config/generateFiles.py` to put output in out folder. Deploy these files onto dev and production as needed.
 
-On occasion, the SSL certificates expire denying users access to the sites.  Those certificates are supposed to update via cron, but they expire they can be re-issued manually with:
+On occasion, the SSL certificates expire denying users access to the sites.  Those certificates are supposed to update via cron, but if they expire they can be re-issued manually with:
 `sudo /opt/letsencrypt/letsencrypt-auto renew --post-hook "service nginx reload"`
 
 #### Deployments
