@@ -29,3 +29,8 @@ Patch deployment: connect to the production server and run as root `/var/www/DEP
 #### Ingestion
 
 If ingestion breaks, look on dev at `/usr/scripts/log/update.log` for an explanation. Fix the problem and restart the process by running `cd /usr/scripts/voteview_metadata && sudo -u voteview ./updateDB/UPDATE`. 
+
+
+#### Writer
+
+To regenerate all the output files, run on dev `rm -r /var/www/voteview/static/data/out && sudo -u voteview venv/bin/voteview_writer --congresses=all /var/www/voteview/static/data/out/`
