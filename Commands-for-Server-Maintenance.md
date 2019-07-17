@@ -24,3 +24,8 @@ On occasion, the SSL certificates expire denying users access to the sites.  Tho
 Full deployment: to deploy, first ensure that the dev branch of WebVoteView is pulled into master, and then connect to the production server and run as root: `/var/www/DEPLOY`. This will move over all of the code and the entire mongo db to the production server.
 
 Patch deployment: connect to the production server and run as root `/var/www/DEPLOY_HOURLY`. There should be a cron job doing this already. It will check for the existence of `/usr/scripts/voteview_metadata/hourly_backup/patch.zip` which is created by a call to `READ_MANIFEST` in that same folder which is supposed to be called by `/usr/scripts/voteview_metadata/updateDB/UPDATE`.
+
+
+#### Ingestion
+
+If ingestion breaks, look on dev at `/usr/scripts/log/update.log` for an explanation. Fix the problem and restart the process by running `cd /usr/scripts/voteview_metadata && sudo -u voteview ./updateDB/UPDATE`. 
