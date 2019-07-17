@@ -33,4 +33,4 @@ If ingestion breaks, look on dev at `/usr/scripts/log/update.log` for an explana
 
 #### Writer
 
-To regenerate all the output files, run on dev `rm -r /var/www/voteview/static/data/out && sudo -u voteview venv/bin/voteview_writer --congresses=all /var/www/voteview/static/data/out/`
+To regenerate all the output files, run on dev `rm -r /var/www/voteview/static/data/out && sudo -u voteview /usr/scripts/voteview_metadata/venv/bin/voteview_writer --congresses=all /var/www/voteview/static/data/out/`
