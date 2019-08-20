@@ -16,7 +16,7 @@ Automated jobs are kept in the `voteview` user's `crontab`. To edit, run `sudo c
 
 ### Every Election
 - Follow the procedures above for member photos.
-- Make sure the district geometry is not expired; in Mongo, this is `use district_geog` followed by `db.districts.updateMany({"properties.endcong": OLD_CONGRESS_NUMBER}, {"$set": {"properties.endcong": NumberInt(NEW_CONGRESS_NUMBER)}})`. If the geometry is expired, ingest new geometry (TODO)
+- Make sure the district geometry is not expired; in Mongo, this is `use district_geog` followed by `db.districts.updateMany({"properties.endcong": OLD_CONGRESS_NUMBER}, {"$set": {"properties.endcong": NumberInt(NEW_CONGRESS_NUMBER)}})`. Note that this must be done on both production and development servers. If the geometry is expired, ingest new geometry (TODO)
 - As soon as the new congress votes, run a full UPDATE script to ensure data is generated for the new congress.
 - Manually check **/static/config.json** to see that the maximum congress number has updated.
 - Optionally, manually update the fallback maximum congress number (used when the above config file cannot be read) by running `grep -rnw ./model -e '116'` and checking places where it is used.
