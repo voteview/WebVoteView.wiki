@@ -16,7 +16,8 @@ Automated jobs are kept in the `voteview` user's `crontab`. To edit, run `sudo c
 
 ### Every Election
 - Follow the procedures above for member photos.
-- Update district geography. See [voteview/district_geog_update](https://github.com/voteview/district_geog_update) 
+- Update district geography. See [voteview/district_geog_update](https://github.com/voteview/district_geog_update) repository for how this works.
+- TODO: How to generate the smaller district geography files for the main site.
 - As soon as the new congress votes, run a full UPDATE script to ensure data is generated for the new congress.
 - Manually check **/static/config.json** to see that the maximum congress number has updated.
 - Optionally, manually update the fallback maximum congress number (used when the above config file cannot be read) by running `grep -rnw ./model -e '116'` and checking places where it is used.
