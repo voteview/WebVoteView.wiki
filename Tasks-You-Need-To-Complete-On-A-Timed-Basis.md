@@ -8,6 +8,7 @@ Automated jobs are kept in the `voteview` user's `crontab`. To edit, run `sudo c
 ### Every Special Election / New Congressperson
 - Wait until congressperson appears, having voted
 - Scrape photo for the newly elected: See the [voteview/member_photos](https://github.com/voteview/member_photos) repository for information.
+- Probably regenerate static files about chamber control? Need to document this.
 
 ### Every Year
 - Update the Wiki page for libraries and dependencies, evaluate whether any libraries require upgrades
