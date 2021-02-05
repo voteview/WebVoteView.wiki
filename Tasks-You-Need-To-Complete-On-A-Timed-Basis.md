@@ -17,6 +17,7 @@ Automated jobs are kept in the `voteview` user's `crontab`. To edit, run `sudo c
 
 ### Every Election
 - Follow the procedures above for member photos.
+- Follow the procedures (described at [voteview/tag_twitter](https://github.com/voteview/tag_twitter)) to attach Twitter accounts to new members.
 - Update district geography. See [voteview/district_geog_update](https://github.com/voteview/district_geog_update) repository for how this works.
 - TODO: How to generate the smaller district geography files for the main site.
 - As soon as the new congress votes, run a full UPDATE script to ensure data is generated for the new congress.
